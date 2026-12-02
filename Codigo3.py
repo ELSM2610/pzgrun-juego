@@ -16,8 +16,7 @@ HEIGHT = 500
 CLICK_RADIUS = 20
 NUM_BATERIAS = 10 * level
 BATTERY_SPEED = 2
-VOLUME_NUM = float(input("¿Que volumen quieres? se recomienda 0.2: "))
-print("iniciando juego...")
+VOLUME_NUM = 0.2
 
 dots = []
 battery_directions = []
