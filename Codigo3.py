@@ -14,7 +14,7 @@ level = 1
 WIDTH = 1000
 HEIGHT = 500
 CLICK_RADIUS = 20
-NUM_BATERIAS = 10 * level
+NUM_BATERIAS = 5 * level
 BATTERY_SPEED = 2
 VOLUME_NUM = 0.2
 
@@ -38,7 +38,7 @@ boton_reset1 = Rect((WIDTH // 2 - 300, 400), (300, 50))
 boton_reset2 = Rect((WIDTH // 2 - 100, 400), (300, 50))
 boton_next = Rect((WIDTH // 2 - -50, 400), (300, 50))
 
-fondo = Actor('cables')
+fondo = Actor ('cables')
 
 def OverMSG():
  global gameover_msg
@@ -266,7 +266,7 @@ def machine_time():
 def reset_game():
     global time, lines, next_dot, message, game_over, draw_over, draw_winner, win, NUM_BATERIAS, BATTERY_SPEED
     time = 40 + (level * 5.0)
-    NUM_BATERIAS = 10 * level
+    NUM_BATERIAS = 5 * level
     BATTERY_SPEED = 2
     clock.unschedule(time_up)
     lines = []
@@ -285,4 +285,3 @@ def reset_game():
     
 clock.schedule(time_up, 1)
 pgzrun.go()
-
