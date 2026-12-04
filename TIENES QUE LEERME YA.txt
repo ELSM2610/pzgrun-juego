@@ -1,0 +1,5 @@
+Codigo 3: Bateria, Cables, eléctrico, low battery y calendar1
+
+CodigoDefinitivo: Space, nave, bluenave,rednave,greennave,purplenave,yellownave, Alien-remix, Awp Shoot
+
+Codigo2: Stealer, Coin, Nave
